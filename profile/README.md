@@ -16,11 +16,11 @@
 ## Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Alternatives to JSON Web Tokens &lpar;JWTs&rpar;](https://www.cerberauth.com/blog/alternatives-to-json-web-tokens-jwt/)
 - [Migrating From Azure AD B2C Without Password Export: Lazy Migration, Bulk Reset, and MFA](https://www.cerberauth.com/blog/migrating-from-azure-b2c-without-password-export/)
 - [Governing Autonomous Systems: Auditability, Non-Repudiation, and Revocation](https://www.cerberauth.com/blog/governing-autonomous-systems-audit/)
 - [Least Privilege at the Data Layer: Relationship-Based Authorization for RAG](https://www.cerberauth.com/blog/rebac-least-privilege-rag/)
 - [Securing the New Attack Surface: Authorization for Tool-Calling Agents and MCP](https://www.cerberauth.com/blog/securing-tool-calling-agents-mcp/)
-- [Beyond the Consent Screen: Agent-to-Agent and Agent-to-App Trust](https://www.cerberauth.com/blog/agent-to-agent-trust-beyond-consent/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Join the Cerberauth community
